@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Folios — Privacy Policy</title>
+  <style>
+    :root { --bg: #FAF8F5; --paper: #F5F0E8; --ink: #2C2416; --accent: #8B6914; --muted: #6B5D4A; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Georgia, 'Times New Roman', serif; background: var(--bg); color: var(--ink); line-height: 1.7; }
+    .container { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+    h1 { font-size: 2rem; color: var(--accent); margin-bottom: 4px; }
+    .app-name { font-size: 0.95rem; color: var(--muted); margin-bottom: 8px; }
+    .updated { font-size: 0.85rem; color: var(--muted); margin-bottom: 40px; }
+    h2 { font-size: 1.2rem; color: var(--ink); margin-top: 36px; margin-bottom: 12px; }
+    p, li { font-size: 1rem; color: var(--ink); margin-bottom: 12px; }
+    ul { padding-left: 24px; }
+    li { margin-bottom: 8px; }
+    strong { color: var(--ink); }
+    .highlight { background: var(--paper); border-left: 3px solid var(--accent); padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 24px 0; }
+    .highlight p { margin-bottom: 0; }
+    a { color: var(--accent); }
+    footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #D4C9B0; font-size: 0.85rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <p class="app-name">Folios — A Private Journal</p>
+    <p class="updated">Effective date: 2 March 2026</p>
+
+    <div class="highlight">
+      <p><strong>The short version:</strong> Folios stores everything on your device. We do not collect, transmit, or have access to your journal entries, personal data, or any usage information. Period.</p>
+    </div>
+
+    <h2>1. Data We Collect</h2>
+    <p><strong>None.</strong> Folios does not collect any personal data. There are no accounts, no sign-ups, no analytics, no crash reporting, and no advertising SDKs.</p>
+
+    <h2>2. Where Your Data Lives</h2>
+    <p>All journal entries, settings, and backups are stored locally on your device in a private app database. If you enable auto-backup, an encrypted copy is written to a folder you choose on your device — never to our servers.</p>
+
+    <h2>3. Encryption</h2>
+    <p>When you export or back up your journal in the <code>.folios</code> format, entries are encrypted with AES-256-GCM using a password you set. The key is derived via PBKDF2-HMAC-SHA256 with 200,000 iterations. We never see or store your password.</p>
+
+    <h2>4. On-Device Processing</h2>
+    <p>Folios uses on-device machine learning for features like mood analysis, writing insights, and language detection. These models run entirely on your phone using Google ML Kit and TensorFlow Lite. <strong>No text ever leaves your device</strong> for processing.</p>
+
+    <h2>5. Permissions</h2>
+    <p>Folios requests only the permissions it needs:</p>
+    <ul>
+      <li><strong>Biometrics / Face ID</strong> — to unlock the app and locked entries. Biometric data is handled by the OS and never accessed by Folios.</li>
+      <li><strong>Notifications</strong> — for optional daily writing reminders and streak nudges. You control these in Settings.</li>
+      <li><strong>Storage access</strong> — only when you choose to export, import, or set up a backup folder. Folios only accesses the specific files and folders you select.</li>
+    </ul>
+
+    <h2>6. Third-Party Services</h2>
+    <p>Folios does not integrate any third-party analytics, advertising, or tracking services. The only third-party code in the app consists of open-source Flutter packages and on-device ML models — none of which transmit data off your device.</p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>Folios does not knowingly collect any data from anyone, including children under 13. Since no data is collected or transmitted, the app is safe for users of all ages.</p>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>If this policy changes, we will update the effective date above. Since Folios collects no data, meaningful changes are unlikely.</p>
+
+    <h2>9. Contact</h2>
+    <p>If you have questions about this policy, reach us at:</p>
+    <p><a href="mailto:support@clarixo.in">support@clarixo.in</a></p>
+
+    <footer>
+      <p>&copy; 2026 Clarixo. Made with care in India.</p>
+    </footer>
+  </div>
+</body>
+</html>
